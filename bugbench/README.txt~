@@ -1,0 +1,1 @@
+This records the files and sequence of files that can trigger ANTLR4 to hang (with our grammar), for C++

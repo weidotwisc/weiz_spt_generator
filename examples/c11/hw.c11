@@ -1,0 +1,12 @@
+
+/* Hello World program */
+
+main()
+{
+  int a = 0;
+  float x = 1.2;
+  double y = 2.2;
+    printf("Hello World");
+
+}
+

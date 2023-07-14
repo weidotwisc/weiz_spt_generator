@@ -1,0 +1,35 @@
+digraph "jgf2dot" {
+  0 [label="nonleaf"]
+  1 [label="nonleaf"]
+  2 [label="<EOF>"]
+  3 [label="nonleaf"]
+  4 [label="nonleaf"]
+  5 [label="main"]
+  6 [label="("]
+  7 [label=")"]
+  8 [label="{"]
+  9 [label="nonleaf"]
+  10 [label="}"]
+  11 [label="nonleaf"]
+  12 [label=";"]
+  13 [label="printf"]
+  14 [label="("]
+  15 [label="\"Hello World\""]
+  16 [label=")"]
+  0 -> 1
+  0 -> 2
+  1 -> 3
+  1 -> 4
+  3 -> 5
+  3 -> 6
+  3 -> 7
+  4 -> 8
+  4 -> 9
+  4 -> 10
+  9 -> 11
+  9 -> 12
+  11 -> 13
+  11 -> 14
+  11 -> 15
+  11 -> 16
+}
